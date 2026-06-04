@@ -1,0 +1,34 @@
+{
+  "company": "Northwind Analytics",
+  "period": "Q1 2026 vs Q1 2025",
+  "sales": {
+    "arr_growth_yoy_pct": 18,
+    "net_new_arr_usd": 2100000,
+    "enterprise_growth_pct": 32,
+    "smb_growth_pct": -4,
+    "products": [
+      {"name": "Workflow Pro", "growth_pct": 24},
+      {"name": "Integrations Hub", "growth_pct": 15},
+      {"name": "Legacy Forms", "growth_pct": -12}
+    ],
+    "enterprise_sales_cycle_change_pct": 12,
+    "win_rate_pct": 28
+  },
+  "customers": {
+    "new_logos": 340,
+    "new_logos_yoy_pct": 22,
+    "expansion_pct_of_net_new_arr": 62,
+    "logo_churn_pct": 6.2,
+    "prior_logo_churn_pct": 4.8,
+    "nrr_pct": 108,
+    "highest_churn_segment": "mid-market"
+  },
+  "revenue": {
+    "gross_margin_pct": 78,
+    "rd_pct_of_revenue": 34,
+    "sm_pct_of_revenue": 38,
+    "operating_margin_pct": -6,
+    "prior_operating_margin_pct": -11,
+    "cash_runway_months": 22
+  }
+}

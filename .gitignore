@@ -1,0 +1,14 @@
+.env
+.env.local
+secrets/secrets.txt
+data/business.db
+secrets/*.txt
+!secrets/secrets.txt.example
+*.secrets.txt
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.idea/
+.vscode/

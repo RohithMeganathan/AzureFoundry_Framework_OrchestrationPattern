@@ -1,0 +1,11 @@
+# Microsoft Agent Framework — core workflows + concurrent orchestration
+agent-framework>=1.0.0
+
+# Azure AI Foundry model inference (FoundryChatClient)
+agent-framework-foundry>=1.0.0
+
+# Azure authentication (run `az login` for local dev)
+azure-identity>=1.19.0
+
+# Load FOUNDRY_* variables from a .env file
+python-dotenv>=1.0.0
